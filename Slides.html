@@ -1,0 +1,1096 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Manim Slides</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.2.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.2.0/theme/black.min.css">
+
+    <!-- Theme used for syntax highlighting of code -->
+    <!-- <link rel="stylesheet" href="lib/css/zenburn.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.13.1/styles/zenburn.min.css">
+    <!-- <link rel="stylesheet" href="index.css"> -->
+  </head>
+
+  <body>
+    <div class="reveal">
+      <div class="slides">
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s0_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          data-background-video-muted
+          >
+            <aside class="notes" data-markdown>This presentatio is by me, Kishan S Patel and partially based on the dissertation of Scott Sutherland</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s0_6b99ea8452769e7a4fab3ddf647546ba8876ded4dd12aedf339a29b79cca005d.mp4"
+          >
+            <aside class="notes" data-markdown>Some loose goals</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s0_a8c170852ebc5bc26f1cdf15e4b73b0fa2b9a5c5e36c511858611eb3d8c78392.mp4"
+          >
+            <aside class="notes" data-markdown>Some slight review of what Newtons is</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s0_932fc96f325567c228a83c292becdf0be2e2d71fadc7a124f45947bf9fcfcfbe.mp4"
+          >
+            <aside class="notes" data-markdown>How does newtons method extend to the complex numbers?</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s0_f5a486375f86063aaf190abb8bd8534193d96eab369cf70fd9dc46d7e97f9788.mp4"
+          >
+            <aside class="notes" data-markdown>When can we be sure newtons method converges?</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s0_7ee9f1070420daafdce07250a6b87d562860f5b426f6087699868f73c3a72976.mp4"
+          >
+            <aside class="notes" data-markdown>Transition / Wipe</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          >
+            <aside class="notes" data-markdown>Some review on newtons method and a lil history</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_6b99ea8452769e7a4fab3ddf647546ba8876ded4dd12aedf339a29b79cca005d.mp4"
+          >
+            <aside class="notes" data-markdown>This root-finding procedure was made by Isaac newton</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_a8c170852ebc5bc26f1cdf15e4b73b0fa2b9a5c5e36c511858611eb3d8c78392.mp4"
+          >
+            <aside class="notes" data-markdown>This root-finding procedure was made by John Method</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_1971296ef7100f85682881b4f39a7f824623e8aba386780ca541d6af9af0224f.mp4"
+          >
+            <aside class="notes" data-markdown>Newtons method is a root finding algorithm, for a given function f, we wish to know the value of x that makes 'f' equal to 0</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_7ee9f1070420daafdce07250a6b87d562860f5b426f6087699868f73c3a72976.mp4"
+          >
+            <aside class="notes" data-markdown>Newtons method is the following sequence</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_ee1b8079b69c8fac4e89d5b4d14fe6a1a085bba1e8a12a3db1bba80440b45582.mp4"
+          >
+            <aside class="notes" data-markdown>Where we take some initial value x0 and iterate this sequence</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_354507dab404d8966f0f71f7473966bea86d6a31685ab77f447741c5d3c7ab61.mp4"
+          >
+            <aside class="notes" data-markdown>A little side-note however, this method that everybody uses is *not* the method that Newton used, it was first made public in this text by newton</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_3a63d82f088d0319d2408e07306a2066025170b88383edfa4055383daf295230.mp4"
+          >
+            <aside class="notes" data-markdown>This method looks pretty different than the one normally taught and used cause newton kinda made it feel really complicated</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_1da87dbddd60cda5074f5fc382be574a13d3ad338508519a5dc700978e076004.mp4"
+          >
+            <aside class="notes" data-markdown>After some amount of steps, he would settle on a root that was good enough for his needs - and this was the extent of Newton's involvement</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_5a4a22b3a0a4db0c71571724871784b92a93625535a7f5e9bc82d0e79a05523c.mp4"
+          >
+            <aside class="notes" data-markdown>This method as we know it now arose from Joseph Raphson</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_39748f6e3b319a6fbbd9c11140c75a3934b605c13dd1a9ae1448aa976ef54b98.mp4"
+          >
+            <aside class="notes" data-markdown>The general consesus is that Raphson's version is just better than Newton's hack, but essentially its the same thing just less obscured, which is while you'll read this as the Newton-Raphson Method often</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_cbd3ec8e028e33040c60867a0e1b19b6f42c937c82ad06feb8941e9af03544b1.mp4"
+          >
+            <aside class="notes" data-markdown>I'll just be referring to it as just the raphson method just because it takes a little less space, sorry Raphson</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_6a0be5cf7ac335fc9d84dd151a25269b96c1d5aa0d8981dceba7140be4ee650f.mp4"
+          >
+            <aside class="notes" data-markdown>The goal of Sutherland's thesis is a breakdown of this method farther than what either Newton or Raphson sought, the first step for this will be to switch from our iterative view into one of composition</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s1_071770cd3040f89fb3fded13b8bfcea3a1e0197f511694c5b5cea235292dbc01.mp4"
+          >
+            <aside class="notes" data-markdown>Fade Out Transition</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_ed3f7cf89827d16ab7700c57306a7d76a34724e66e0c8b07feda48e119e9b64e.mp4"
+          >
+            <aside class="notes" data-markdown>I'll come back to exactly why iterative composition makes this clear, but first just a little geometric review of what newtons method is doing as the real number case offers a glimpse into the complexity later on</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_a8c170852ebc5bc26f1cdf15e4b73b0fa2b9a5c5e36c511858611eb3d8c78392.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_5ad25b38256153f484e08a68796d110591f73a74508d4dc32a15cfa7d8182ffd.mp4"
+          >
+            <aside class="notes" data-markdown>We apply the function</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_66fc26de4e7a11db3529bdf6db40c00d63937373dd1614303733b08da4073b23.mp4"
+          >
+            <aside class="notes" data-markdown>And we keep applying the function until we make it to a point</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_d18bc10d0df15162cc3b4d0ac8252abe20af89e80f5216b4802aa224ae6421bf.mp4"
+          >
+            <aside class="notes" data-markdown>And with only 3 iterations, its pretty good</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_daced522dd7746c753f973565feaa8b79abfdb9d91796c80853ad2699d776c25.mp4"
+          >
+            <aside class="notes" data-markdown>A peculiar question brought up partially by Arthur Cayley in 1879 is how does the seed value determine its trajectory, or 'orbit' in more modern terms.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_944e33d0d7237c2f1ae6c4ab8addd9e35c58c1bcbe87f1f4962f44968cd0a33f.mp4"
+          >
+            <aside class="notes" data-markdown>Showing an arrow to track the path of our seed under iteration</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_a549c8a4cd494b611186cd5af39965ca48b5a073311d387708a16097a9fff3f9.mp4"
+          >
+            <aside class="notes" data-markdown>A thing we can notice is that if we start near a root, it tends to attract to that root Complexity arises though if we want to understand what happens when our limiting root changes as we vary x0</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_fea7f2b3965af306256e98e6a367d23b24af3e066ecf0e19cdf1b8843168c19b.mp4"
+          >
+            <aside class="notes" data-markdown>This here pretty quickly converges to this middle root, however if we slightly nudge our starting value by just a tenth</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_7380fd8b9230e5e88eeca8c815bede5ecd0099a400060d7fea51b6fa9af72bf0.mp4"
+          >
+            <aside class="notes" data-markdown>The method kinda goes erratic until it flings itself far enough to converge to the leftmost root, we can push this method just a 0.01, a hundreth  to the right and it will converge to the same root but do so significantly quicker</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_19f5de60ffe015d2b101197c92164bdddbaaf93bec8b49e7dd36acb6d7d84c97.mp4"
+          >
+            <aside class="notes" data-markdown>If we push x0 closer however back to -0.5 - we can see that in between those values it actually can go to the last root somehow, but during the transition of limiting points there seems to be a huge decrease of effiency / convergence, and even here we can see that newtons method will actually bounce around a little bit first</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_ea9ab03a6d192cebe05eb2a7aca5f12157fa9d54ba4c52bf292c9444865e6f5b.mp4"
+          >
+            <aside class="notes" data-markdown>And again we can notice that at this sort of boundry between the two limits the function will indeed converge, but do so everso erraticly</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s2_3f46a19d1595d1868e43548d9b1df6522a82ca7c0aaf616516d872f0e456dc1c.mp4"
+          >
+            <aside class="notes" data-markdown>Fade Out Transition</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_21b700087ade6e099d74af6f74e367155e6798d7d38f2bf1a63417a89335c63c.mp4"
+          >
+            <aside class="notes" data-markdown>Going back to the formula formula for newtons method</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_932fc96f325567c228a83c292becdf0be2e2d71fadc7a124f45947bf9fcfcfbe.mp4"
+          >
+            <aside class="notes" data-markdown>While newtons method works for any continuous/differentiable function, we are going to focus our view to polynomials</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_f5a486375f86063aaf190abb8bd8534193d96eab369cf70fd9dc46d7e97f9788.mp4"
+          >
+            <aside class="notes" data-markdown>Focusing our attention to cubics, although most of what im going to say generalizes to any polnomial</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_7ee9f1070420daafdce07250a6b87d562860f5b426f6087699868f73c3a72976.mp4"
+          >
+            <aside class="notes" data-markdown>While we normally deal with polyomials in terms of coefficients, because we are specifically interested in the roots of the polynomial it makes more sense to talk about the factored form of the polynomial</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_ee1b8079b69c8fac4e89d5b4d14fe6a1a085bba1e8a12a3db1bba80440b45582.mp4"
+          >
+            <aside class="notes" data-markdown>The factored form has a lot of advantages that makes it nicer to work with, like how it lets us cut down from 4 coefficient variables to 3 roots</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_6301f9e21f0be8d1229aceca6a5b69eaad03526d6c309bb4edaff1c9110bad4e.mp4"
+          >
+            <aside class="notes" data-markdown>Another nice thing is that the factored form has this sort of symetry between each root, meaning each one is swappable</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_7f741ea0c42b0c29af7c067abc4609bdf42f54628d10ba6369196516210c0051.mp4"
+          >
+            <aside class="notes" data-markdown>Using newtons method on this polynomial means trying to actually find what these roots are for the function, and while before I talked about specifically the real value case - as you all know because of the Fundamental thereom of calculus - you can always find these roots if you allow them to take complex values</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_08274dc451fc38c4b4a34214ee8f85fea9da2217c88c6d8c5e075689fadffc5e.mp4"
+          >
+            <aside class="notes" data-markdown>Which means we change our domain from the real numbers to itself to a map N between the comple numbers and themselves</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_a7311a76bef8592528a18aebdac5bffe4701ef440e7fa7fe546e2dd1f0d1b33b.mp4"
+          >
+            <aside class="notes" data-markdown>Well technically, we extend our view onto the Rieman sphere</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_8927d7ff7f4e340e0027692b7a97e9ab89e9fdf574038e58872a4691a517885b.mp4"
+          >
+            <aside class="notes" data-markdown>Where the riemann sphere is just the complex numbers made *compact* by adjoining the point at infinity. Knowing this, lets switch our view into the complex plane</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s3_9016b4ac959f36f41577af8433adc25e2468453ad92c01118c6b1c7961fb74f4.mp4"
+          >
+            <aside class="notes" data-markdown>Fade Out</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          >
+            <aside class="notes" data-markdown>In the complex plane, we can still do this same process with newtons method. Although the real number case has this nice geometric view of tangent lines and intersecting points, the formula still works for complex values</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_6b99ea8452769e7a4fab3ddf647546ba8876ded4dd12aedf339a29b79cca005d.mp4"
+          >
+            <aside class="notes" data-markdown>And we can add points for each root for this example cubic we were looking at before</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_a8c170852ebc5bc26f1cdf15e4b73b0fa2b9a5c5e36c511858611eb3d8c78392.mp4"
+          >
+            <aside class="notes" data-markdown>Something also I want to note is that we are going to be looking at the same cubic as before, except now as a function from C to C</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_932fc96f325567c228a83c292becdf0be2e2d71fadc7a124f45947bf9fcfcfbe.mp4"
+          >
+            <aside class="notes" data-markdown>Returning back, we can see what z0 does</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_f5a486375f86063aaf190abb8bd8534193d96eab369cf70fd9dc46d7e97f9788.mp4"
+          >
+            <aside class="notes" data-markdown>Like before in the real number case, we start with some initial 'seed value' z0</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_7ee9f1070420daafdce07250a6b87d562860f5b426f6087699868f73c3a72976.mp4"
+          >
+            <aside class="notes" data-markdown>And we can move around and what not like before</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_ee1b8079b69c8fac4e89d5b4d14fe6a1a085bba1e8a12a3db1bba80440b45582.mp4"
+          >
+            <aside class="notes" data-markdown>Im going to put it here since we know from before its just going to go to it leftmost root</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_354507dab404d8966f0f71f7473966bea86d6a31685ab77f447741c5d3c7ab61.mp4"
+          >
+            <aside class="notes" data-markdown>While in the real number graph case we have this nice visual intuition with tangent lines and zeroes - we can still play the same game with complex numbers and take a step</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_eaf2cc6d8b30d68e36bb0d30c5c3c24f1c2f6e0bf6673952e3367c72f7f78ff5.mp4"
+          >
+            <aside class="notes" data-markdown>Then another one</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_7f741ea0c42b0c29af7c067abc4609bdf42f54628d10ba6369196516210c0051.mp4"
+          >
+            <aside class="notes" data-markdown>And so on and so on</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_1f012e7ca8471d0e3e616f2414c09e8a054946fdf551ca250c81d70194851f48.mp4"
+          >
+            <aside class="notes" data-markdown>We can play this same game now except we can see what this will do for an complex starting point</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_3b286b3acf21fdf016dfe9316e5ec6db9b2101f6668d594f18b6777b2caa239f.mp4"
+          >
+            <aside class="notes" data-markdown>And we can see this strange slower convergence happens on the boundry again</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_a7311a76bef8592528a18aebdac5bffe4701ef440e7fa7fe546e2dd1f0d1b33b.mp4"
+          >
+            <aside class="notes" data-markdown>If we move around our z value in the complex plane, we can see this 'boundry chaos' seems to persist even there</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_8927d7ff7f4e340e0027692b7a97e9ab89e9fdf574038e58872a4691a517885b.mp4"
+          >
+            <aside class="notes" data-markdown>Now I'm going to do the same thing with a polynomial that does have complex roots</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_9016b4ac959f36f41577af8433adc25e2468453ad92c01118c6b1c7961fb74f4.mp4"
+          >
+            <aside class="notes" data-markdown>And notice that even with a different polynomial this behavior continues</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_527739ef5e32dbe8239d288d8c150c1e8f06ab502f20a44faf13cf154965d525.mp4"
+          >
+            <aside class="notes" data-markdown>We can do only so much from looking at the path of one seed value at a time though, so I'm going to show a demonstration of a very common practice in Holomorphic Dynamis</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_1da87dbddd60cda5074f5fc382be574a13d3ad338508519a5dc700978e076004.mp4"
+          >
+            <aside class="notes" data-markdown>This is where the cool stuff begins, lets see what a whole array of seed values will do, lets spread a bunch of different values across the plane</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_29abc90ddcd14e56c8373253b12b72d3463a923ecf90bf3a29304e8f5680a113.mp4"
+          >
+            <aside class="notes" data-markdown>We can see how all the points step forward</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_f7ac5717af5cbf894681e454697458ada975376d92bcb00361d0633f9dbdf91b.mp4"
+          >
+            <aside class="notes" data-markdown>As we keep iterating, notice how (like as we saw before) points near each root pretty quickly getting nestled in, while some points bounce around and get flung out really far before converging</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_af9d5f04b3b9339d4bd023118a373de824383bd07a800c7c34ad5d2e8067536e.mp4"
+          >
+            <aside class="notes" data-markdown>We can color each starting point by what root it converged into</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_9b24d34778946e39e2adddf5fdded2079899588049bd17f0ff4aafcfdc76628a.mp4"
+          >
+            <aside class="notes" data-markdown>If we sort of 'unwind' all of these points back to there starting positions. Looking at this, we can notice how in the boundry between seed values that aproach a root - there is sometimes these random points that converged to the farther one.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_77aabd23c3d42ca02705f2a3b506f1429a71c5b0b4eacf23f3bc760f21822109.mp4"
+          >
+            <aside class="notes" data-markdown>This isn't really enough resolution to get the full picture, so lets double the number</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_0a871bef07fdfd7e07cea0706f502cc385d53cfdb144bf7670d19a5abae7902c.mp4"
+          >
+            <aside class="notes" data-markdown>We then play this same game of iteration</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_9952335ac1b3d0c5beefef2fcb598be8f9618e6a46df5ad96fb813891477036f.mp4"
+          >
+            <aside class="notes" data-markdown>We color and then unwind</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_c36710fd1c04fa2d11c06dea9461324c5d1230c0958178be637657dca3e1951b.mp4"
+          >
+            <aside class="notes" data-markdown>The shape seems to be a bit clearer, but even this doesnt seem to be enough resolution</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_f677da95a9a2e4239e04ba4ca147eb1ffee4382fd7b9cf2caa44be7a7b59e8a3.mp4"
+          >
+            <aside class="notes" data-markdown>Iterating again about 20 times - </aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_2e065be66cbc820dddb08e830ebc0bf80a6c5a793c306bb749575cd22d3566b6.mp4"
+          >
+            <aside class="notes" data-markdown>We unwind and color again. This shape at the boundries seems to contain more and more of these blobs, but to get a full appreciation - we need to go to an even higher resolution - if you kepts increasing and increasing the amount of points you sample, doing this game for every single pixel on the screen, this is what you would get</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s4_b7e00ab80770cff54ec0d681db28448f3b28ab5198cb8fb06d4a11681d7ba699.mp4"
+          >
+            <aside class="notes" data-markdown>A fractal</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          >
+            <aside class="notes" data-markdown>Zooming in we can clearly see where all the complexity is happening</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_6b99ea8452769e7a4fab3ddf647546ba8876ded4dd12aedf339a29b79cca005d.mp4"
+          >
+            <aside class="notes" data-markdown>Zooming in further we can see this complexity really does seem to go on forever</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_a8c170852ebc5bc26f1cdf15e4b73b0fa2b9a5c5e36c511858611eb3d8c78392.mp4"
+          >
+            <aside class="notes" data-markdown>Zooming back out</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_932fc96f325567c228a83c292becdf0be2e2d71fadc7a124f45947bf9fcfcfbe.mp4"
+          >
+            <aside class="notes" data-markdown>Moving along (or into) just staring at the pretty image - we can additionally color each pixel loosely on *how slow* it converges to said root. To be clear whats goes on - each pixel is being treated as a seed value and is following newtons method until it gets close enough to a root - how many iterations it takes until it gets 'close enough' is what I use to determine the colors here.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_250ace229a5a31d4e9fc3ff8a1732c12f977f4b8d35ad4b453aa4de00db2a618.mp4"
+          >
+            <aside class="notes" data-markdown>Zooming in on the chaotic boundry, we can see that it seems like the convergence is slower and slower the closer it is to this fractal boundry</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_f425b8a3a7666b79626fde9c09205e2c3369b73466f76cc676de94191b5885a1.mp4"
+          >
+            <aside class="notes" data-markdown>And is decreased when we look right near the roots</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_7f741ea0c42b0c29af7c067abc4609bdf42f54628d10ba6369196516210c0051.mp4"
+          >
+            <aside class="notes" data-markdown>Another piece of terminology to mention, related to how points close to a root will tend to a root - we call this a basin of this root, in this case this is an immediate basin which is a basin of r that also contains r itself</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_1f012e7ca8471d0e3e616f2414c09e8a054946fdf551ca250c81d70194851f48.mp4"
+          >
+            <aside class="notes" data-markdown>More formally we say that the basin of attraction for a point alpha is the set of points which converge to alpha under repeated composition of our newton's map</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_3b286b3acf21fdf016dfe9316e5ec6db9b2101f6668d594f18b6777b2caa239f.mp4"
+          >
+            <aside class="notes" data-markdown>If we bring back out our little sample point and arrows</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_4944776dfc832a61c3c875ef85bfcfe866b6ecf7099996a2c3a9eef4a25fc848.mp4"
+          >
+            <aside class="notes" data-markdown>Moving it along we like before - where it starts to 'blow up' becomes a lot easier to notice</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_5a4a22b3a0a4db0c71571724871784b92a93625535a7f5e9bc82d0e79a05523c.mp4"
+          >
+            <aside class="notes" data-markdown>This fractal isn't just a one off case for this polynomial</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_39748f6e3b319a6fbbd9c11140c75a3934b605c13dd1a9ae1448aa976ef54b98.mp4"
+          >
+            <aside class="notes" data-markdown>If we move around the roots of this polynomial it seems like the fractal boundries never truly go away, and what the fractal boundry means in this context is a messier and more chaotic path a seed value has to take.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_941dbe40773e98d88c8d1e0ad6e8099bdf7de503a2215981ed802508e76142e7.mp4"
+          >
+            <aside class="notes" data-markdown>In a sense, a way we can study and understand when newtons method acts chaotically by studying the boundry of this fractal</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_98bd091d4faa070a29ef65c91e556402b04a99014d1f4f40b6eda33fda724d01.mp4"
+          >
+            <aside class="notes" data-markdown>The terminology that is very related to this chaos is that this boundry is called the Julia Set of our map N(z)</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_a549c8a4cd494b611186cd5af39965ca48b5a073311d387708a16097a9fff3f9.mp4"
+          >
+            <aside class="notes" data-markdown>Fade out julia fractal</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_fea7f2b3965af306256e98e6a367d23b24af3e066ecf0e19cdf1b8843168c19b.mp4"
+          >
+            <aside class="notes" data-markdown>To get the fractal we could use a vibes based 'just move the roots and see the picture', maybe try seeing how the fractal behaves as we apply symettries over the roots</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_eb2490976ae4f6cf0ce259b395556c6e31107fb11ec684da186451f0ef42779b.mp4"
+          >
+            <aside class="notes" data-markdown>Another fact is this fractal / map stays similar if we just translate or scale the roots by some complex value</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_3f46a19d1595d1868e43548d9b1df6522a82ca7c0aaf616516d872f0e456dc1c.mp4"
+          >
+            <aside class="notes" data-markdown>The more formal way to say this is that our map has affine invariance</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_aaac0a83f9e967387a9365e2a101e25d5736ccc052862112ad4db3fb17cf2c4c.mp4"
+          >
+            <aside class="notes" data-markdown>The affine in this part just refers to rotation and scale</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_f16810e6ec104ba8e3194f1bde02503613db84a5f9bb75c291a825f22aca44a5.mp4"
+          >
+            <aside class="notes" data-markdown>What this means is when we study these maps, what is done in Sutherland's paper other sources I've found is that instead of accounting for roots within the entire complex plane, we can focus our view to roots within the unit disk</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_af31a07a680ffdaa6065e2ac338fc423ea4baa7729498819e48a5ae3e061ec9e.mp4"
+          >
+            <aside class="notes" data-markdown>You can apply this transform which just scales each root by the large absolute value of all of them which will bring them into the unit disk</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s5_72e27d382d788d371c5d5f4ca766505073993569cf26c5960e7261c58aed202f.mp4"
+          >
+            <aside class="notes" data-markdown>Applying the transformation we can see that it does indeed lie on the disc and look similar</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_6b99ea8452769e7a4fab3ddf647546ba8876ded4dd12aedf339a29b79cca005d.mp4"
+          >
+            <aside class="notes" data-markdown>At first it may seem like a weird connection, but really what newtons method for a polynomial is doing is creating a new function with fixed points at the roots of the polynomial</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_b59e747c33157d27b5c2b08fb5935b9f19213f97547438748d3b8e5bef74271a.mp4"
+          >
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_ee1b8079b69c8fac4e89d5b4d14fe6a1a085bba1e8a12a3db1bba80440b45582.mp4"
+          >
+            <aside class="notes" data-markdown>Understanding when the fixed point method works or doesn't work helps lead into more insight</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_354507dab404d8966f0f71f7473966bea86d6a31685ab77f447741c5d3c7ab61.mp4"
+          >
+            <aside class="notes" data-markdown>I could go really deep into this because this question is basically what Holomorphic Dynamics is which has been something I've been trying to learn in my free time - but I am not confident in my time or ability to present so I'll stick to the review from the paper</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_c76fd0535dd047d662332e574918d4835db3d3a900e2e5bb18af69edce2eef84.mp4"
+          >
+            <aside class="notes" data-markdown>A property of the fixed point method is that for any given fixed point alpha, we say alpha is an attracting fixed point if the derivative of f at alpha has an absolute value less than one</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_c14518751a68f81f48aba9d72a60fa8d3cab927c990f34c48aa5f71d92c466e8.mp4"
+          >
+            <aside class="notes" data-markdown>The intuition for why this is true is when you look at a transformation, what the derivative tells you at a point is how nearby points in the pre-image are going to scale and rotate in the image </aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_08274dc451fc38c4b4a34214ee8f85fea9da2217c88c6d8c5e075689fadffc5e.mp4"
+          >
+            <aside class="notes" data-markdown>If we look at a collection of ponits like this grid and map it through a function</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_a7311a76bef8592528a18aebdac5bffe4701ef440e7fa7fe546e2dd1f0d1b33b.mp4"
+          >
+            <aside class="notes" data-markdown>If we zoom into near the point at zero (where the derivative is 0 or below 1) - we see that the grid lines / points become denser after the transformation, and at the point where the derivative is 0 they sort of collapse towards said point, which makes the point at 0 an attracting fixed point of z^2</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_930a9d6494c338d49df1df190b14fbc6ed0a01b0608835f10a09d8e5d327760e.mp4"
+          >
+            <aside class="notes" data-markdown>Zooming back out, if the derivative at a fixed point has an absolute value less than one we call it attracting, and if it is greater than 1 it is repelling. If the derivative is exactly zero then that fixed point is super-attracting, meaning points near it shrink into it *alot*</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_527739ef5e32dbe8239d288d8c150c1e8f06ab502f20a44faf13cf154965d525.mp4"
+          >
+            <aside class="notes" data-markdown>Looking back at newtons method, </aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_c0802a300d5195e6e40030d6699677d753fcb153438155751d03374af9e81cd2.mp4"
+          >
+            <aside class="notes" data-markdown>Taking the derivative and simplifying</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_cbd3ec8e028e33040c60867a0e1b19b6f42c937c82ad06feb8941e9af03544b1.mp4"
+          >
+            <aside class="notes" data-markdown>What this expression tells us is that under a newton map, the zeros of the polynomial are also zeroes of the derivative of the newton map - and because they are also fixed points - every root will be a *superattracting fixed point*</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_6a0be5cf7ac335fc9d84dd151a25269b96c1d5aa0d8981dceba7140be4ee650f.mp4"
+          >
+            <aside class="notes" data-markdown>This expression does show us another issue though, the inflextion points of our polynomial also becomes zeros of our newtons map derivative. This isn't immediately a bad thing, because if said inflection point of our polynomial isn't a fixed point of the newton map - then it won't be attracted. Even if we have a polynomial with an inflextion point at a fixed point of newtons map, by necessity that means its already a root of the polynomial.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_071770cd3040f89fb3fded13b8bfcea3a1e0197f511694c5b5cea235292dbc01.mp4"
+          >
+            <aside class="notes" data-markdown>This understanding of the fixed point method also gives us a very nice argument for why newtons method converges slower when dealing with roots with a multiplicity greater than 1, not going into the whole proof but if you rearrange the terms here</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_d18bc10d0df15162cc3b4d0ac8252abe20af89e80f5216b4802aa224ae6421bf.mp4"
+          >
+            <aside class="notes" data-markdown>You can rearrange to reach the result that the derivative of newtons method at a given root is equal to the following where m is the multiplicity of the root. When m is just one this means the derivative is zero - therefore it is superattracting, but if its greater than one it just means its less than one and will converge slower.</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s6_daced522dd7746c753f973565feaa8b79abfdb9d91796c80853ad2699d776c25.mp4"
+          >
+            <aside class="notes" data-markdown>You can also use the derivative to show that the point at infinity is a *repelling* fixed point, with its derivative greater than 1, the largest the degree of the polynomial the more the point at infinity repels</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_634431e04502d6d93a79f7514e21e975a6a88c18e13b2f6243d600de1b8a4cd8.mp4"
+          >
+            <aside class="notes" data-markdown>Continuing off this is a bit strange, this thesis is really dense and everything I've convered so far is basically less than a fourth of the paper itself - but I couldn't really skip it because its kindof vital to understanding many other things - and even then I'm at the point of not truly understanding</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_6b99ea8452769e7a4fab3ddf647546ba8876ded4dd12aedf339a29b79cca005d.mp4"
+          >
+            <aside class="notes" data-markdown>The thesis delves way past my ability to explain (especially cause I was a bit crunched for time because of other classes) but the main results are finding the width of imediate basins</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_a8c170852ebc5bc26f1cdf15e4b73b0fa2b9a5c5e36c511858611eb3d8c78392.mp4"
+          >
+            <aside class="notes" data-markdown>Paper 1</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_932fc96f325567c228a83c292becdf0be2e2d71fadc7a124f45947bf9fcfcfbe.mp4"
+          >
+            <aside class="notes" data-markdown>Paper 2</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_f5a486375f86063aaf190abb8bd8534193d96eab369cf70fd9dc46d7e97f9788.mp4"
+          >
+            <aside class="notes" data-markdown>Paper 3</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_7ee9f1070420daafdce07250a6b87d562860f5b426f6087699868f73c3a72976.mp4"
+          >
+            <aside class="notes" data-markdown>Paper 4</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_ee1b8079b69c8fac4e89d5b4d14fe6a1a085bba1e8a12a3db1bba80440b45582.mp4"
+          >
+            <aside class="notes" data-markdown>Paper 5</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_6301f9e21f0be8d1229aceca6a5b69eaad03526d6c309bb4edaff1c9110bad4e.mp4"
+          >
+            <aside class="notes" data-markdown>Paper 6</aside>
+        </section>
+        <section
+          data-background-size='contain'
+          data-background-color="black"
+          data-background-video="Slides_assets/s7_7f741ea0c42b0c29af7c067abc4609bdf42f54628d10ba6369196516210c0051.mp4"
+          >
+            <aside class="notes" data-markdown>But sadly, this was all I had time to cover</aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.2.0/reveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.2.0/plugin/notes/notes.min.js"></script>
+
+    <!-- To include plugins, see: https://revealjs.com/plugins/ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.2.0/plugin/markdown/markdown.min.js"></script>
+
+    <!-- <script src="index.js"></script> -->
+    <script>
+      Reveal.initialize({
+        /// The list of RevealJS plugins.
+        plugins: [ RevealMarkdown, RevealNotes ],
+        // The "normal" size of the presentation, aspect ratio will
+        // be preserved when the presentation is scaled to fit different
+        // resolutions. Can be specified using percentage units.
+        width: '100%',
+        height: '100%',
+        // Factor of the display size that should remain empty around
+        // the content
+        margin: 0.04,
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+        maxScale: 2.0,
+        // Display presentation control arrows
+        controls: false,
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+        // Display a presentation progress bar
+        progress: false,
+        // Display the page number of the current slide
+        // - true:    Show slide number
+        // - false:   Hide slide number
+        //
+        // Can optionally be set as a string that specifies the number formatting:
+        // - "h.v":   Horizontal . vertical slide number (default)
+        // - "h/v":   Horizontal / vertical slide number
+        // - "c":   Flattened slide number
+        // - "c/t":   Flattened slide number / total slides
+        //
+        // Alternatively, you can provide a function that returns the slide
+        // number for the current slide. The function should take in a slide
+        // object and return an array with one string [slideNumber] or
+        // three strings [n1,delimiter,n2]. See #formatSlideNumber().
+        slideNumber: false,
+        // Can be used to limit the contexts in which the slide number appears
+        // - "all":      Always show the slide number
+        // - "print":    Only when printing to PDF
+        // - "speaker":  Only in the speaker view
+        showSlideNumber: 'all',
+        // Use 1 based indexing for # links to match slide number (default is zero
+        // based)
+        hashOneBasedIndex: false,
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: false,
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: false,
+        // Enable support for jump-to-slide navigation shortcuts
+        jumpToSlide: true,
+        // Push each slide change to the browser history.  Implies `hash: true`
+        history: false,
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+        // Optional function that blocks keyboard events when retuning false
+        //
+        // If you set this to 'focused', we will only capture keyboard events
+        // for embedded decks when they are in focus
+        keyboardCondition: null,
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+        // Enable the slide overview mode
+        overview: true,
+        // Vertical centering of slides
+        center: true,
+        // Enables touch navigation on devices with touch input
+        touch: true,
+        // Loop the presentation
+        loop: false,
+        // Change the presentation direction to be RTL
+        rtl: false,
+        // Changes the behavior of our navigation directions.
+        //
+        // "default"
+        // Left/right arrow keys step between horizontal slides, up/down
+        // arrow keys step between vertical slides. Space key steps through
+        // all slides (both horizontal and vertical).
+        //
+        // "linear"
+        // Removes the up/down arrows. Left/right arrows step through all
+        // slides (both horizontal and vertical).
+        //
+        // "grid"
+        // When this is enabled, stepping left/right from a vertical stack
+        // to an adjacent vertical stack will land you at the same vertical
+        // index.
+        //
+        // Consider a deck with six slides ordered in two vertical stacks:
+        // 1.1    2.1
+        // 1.2    2.2
+        // 1.3    2.3
+        //
+        // If you're on slide 1.3 and navigate right, you will normally move
+        // from 1.3 -> 2.1. If "grid" is used, the same navigation takes you
+        // from 1.3 -> 2.3.
+        navigationMode: 'default',
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+        // Turns fragments on and off globally
+        fragments: true,
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+        // Flags if we should show a help overlay when the question-mark
+        // key is pressed
+        help: true,
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+        // Global override for autolaying embedded media (video/audio/iframe)
+        // - null:   Media will only autoplay if data-autoplay is present
+        // - true:   All media will autoplay, regardless of individual setting
+        // - false:  No media will autoplay, regardless of individual setting
+        autoPlayMedia: null,
+        // Global override for preloading lazy-loaded iframes
+        // - null:   Iframes with data-src AND data-preload will be loaded when within
+        //           the viewDistance, iframes with only data-src will be loaded when visible
+        // - true:   All iframes with data-src will be loaded when within the viewDistance
+        // - false:  All iframes with data-src will be loaded only when visible
+        preloadIframes: null,
+        // Can be used to globally disable auto-animation
+        autoAnimate: true,
+        // Optionally provide a custom element matcher that will be
+        // used to dictate which elements we can animate between.
+        autoAnimateMatcher: null,
+        // Default settings for our auto-animate transitions, can be
+        // overridden per-slide or per-element via data arguments
+        autoAnimateEasing: 'ease',
+        autoAnimateDuration: 1.0,
+        autoAnimateUnmatched: true,
+        // CSS properties that can be auto-animated. Position & scale
+        // is matched separately so there's no need to include styles
+        // like top/right/bottom/left, width/height or margin.
+        autoAnimateStyles: ['opacity', 'color', 'background-color', 'padding', 'font-size', 'line-height', 'letter-spacing', 'border-width', 'border-color', 'border-radius', 'outline', 'outline-offset'],
+        // Controls automatic progression to the next slide
+        // - 0:      Auto-sliding only happens if the data-autoslide HTML attribute
+        //           is present on the current slide or fragment
+        // - 1+:     All slides will progress automatically at the given interval
+        // - false:  No auto-sliding, even if data-autoslide is present
+        autoSlide: 0,
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+        // Use this method for navigation when auto-sliding (defaults to navigateNext)
+        autoSlideMethod: null,
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+        // Opens links in an iframe preview overlay
+        // Add `data-preview-link` and `data-preview-link="false"` to customize each link
+        // individually
+        previewLinks: false,
+        // Exposes the reveal.js API through window.postMessage
+        postMessage: true,
+        // Dispatches all reveal.js events to the parent window through postMessage
+        postMessageEvents: false,
+        // Focuses body when page changes visibility to ensure keyboard shortcuts work
+        focusBodyOnPageVisibilityChange: true,
+        // Transition style
+        transition: 'none', // none/fade/slide/convex/concave/zoom
+        // Transition speed
+        transitionSpeed: 'default', // default/fast/slow
+        // Transition style for full page slide backgrounds
+        backgroundTransition: 'none', // none/fade/slide/convex/concave/zoom
+        // The maximum number of pages a single slide can expand onto when printing
+        // to PDF, unlimited by default
+        pdfMaxPagesPerSlide: Number.POSITIVE_INFINITY,
+        // Prints each fragment on a separate slide
+        pdfSeparateFragments: true,
+        // Offset used to reduce the height of content within exported PDF pages.
+        // This exists to account for environment differences based on how you
+        // print to PDF. CLI printing options, like phantomjs and wkpdf, can end
+        // on precisely the total height of the document whereas in-browser
+        // printing has to end one pixel before.
+        pdfPageHeightOffset: -1,
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+        // The display mode that will be used to show slides
+        display: 'block',
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000
+      });
+      // Override SPACE to play / pause the video
+      Reveal.addKeyBinding(
+        {
+          keyCode: 32,
+          key: 'SPACE',
+          description: 'Play / pause video'
+        },
+        () => {
+          var currentVideos = Reveal.getCurrentSlide().slideBackgroundContentElement.getElementsByTagName("video");
+          if (currentVideos.length > 0) {
+            if (currentVideos[0].paused == true) currentVideos[0].play();
+            else currentVideos[0].pause();
+          } else {
+            Reveal.next();
+          }
+        }
+      );
+    </script>
+  </body>
+</html>
